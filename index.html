@@ -872,6 +872,7 @@
                     </div>
                 </summary>
                 <div class="prompt-list">
+                    <!-- 既存プロンプト -->
                     <div class="prompt-item">
                         <div class="prompt-label">依頼者への資料依頼文</div>
                         <div class="prompt-content">以下の「必要資料リスト」を基に、依頼者に送るメール文面を作成してください。相手は個人オーナーで専門知識がないため、丁寧で角が立たず、なぜその資料が必要か（評価の正確性のため等）を優しく添えた内容にしてください。</div>
@@ -897,6 +898,53 @@
                         <div class="prompt-content">以下の説明文について、一般の方が読むと誤解を招く可能性のある表現（例：価格と価値の混同、確定的な表現など）がないかチェックし、より適切な表現に修正案を提示してください。</div>
                         <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
                     </div>
+                    
+                    <!-- 追加プロンプト (5件) -->
+                    <div class="prompt-item">
+                        <div class="prompt-label">鑑定依頼の初動整理メモ</div>
+                        <div class="prompt-content">以下の相談内容から、鑑定評価の初動整理メモを作成してください。
+・対象不動産の概要
+・鑑定目的
+・想定評価手法
+・不足資料
+・リスク・留意点
+を箇条書きで整理してください。断定せず一般論として。
+（相談内容）</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">依頼者向け鑑定フロー説明文</div>
+                        <div class="prompt-content">以下の鑑定内容について、依頼者向けに
+「今後の流れ」「必要資料」「期間目安」「費用が変動しやすい点」
+をやさしく説明する文章を作成してください。
+不安を煽らないトーンで、断定表現は避けてください。
+（鑑定内容）</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">意見書の構成案（骨組み）</div>
+                        <div class="prompt-content">以下の案件について、
+不動産鑑定評価意見書の構成案を
+見出しレベルで作成してください。
+（案件概要）</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">価格がブレやすい要因の説明文</div>
+                        <div class="prompt-content">以下の不動産種別について、
+価格がブレやすい主な要因を
+依頼者に角が立たない形で説明する文章を作成してください。
+「一般的には」を必ず入れてください。
+（不動産種別）</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">追加調査が必要になるケース説明</div>
+                        <div class="prompt-content">鑑定評価の途中で追加調査が必要になる代表的なケースを、
+依頼者向けに説明する文章にしてください。
+理由と追加期間・費用の目安も一般論で添えてください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
                 </div>
             </details>
 
@@ -913,6 +961,7 @@
                     </div>
                 </summary>
                 <div class="prompt-list">
+                    <!-- 既存プロンプト -->
                     <div class="prompt-item">
                         <div class="prompt-label">公的機関の一般説明ページ要点</div>
                         <div class="prompt-content">国土交通省や公的機関が公開している「地価公示」や「不動産鑑定評価」に関する一般向けの解説ページを探し、その要点を3つにまとめてください。依頼者への説明資料の引用元として使いたいため、信頼できる出典URLも添えてください。</div>
@@ -933,6 +982,44 @@
                         <div class="prompt-content">「相続」目的の場合と、「売買」目的の場合で、不動産鑑定評価において依頼者が特に気にするポイントの違いを一般論として整理してください。</div>
                         <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
                     </div>
+                    
+                    <!-- 追加プロンプト (5件) -->
+                    <div class="prompt-item">
+                        <div class="prompt-label">地価公示・基準地価の調べ方ガイド</div>
+                        <div class="prompt-content">地価公示・都道府県地価調査のデータを調べる方法を、
+初心者向けにステップ形式で整理してください。
+公的サイトの出典URLも併記してください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">取引事例の探し方（公的データ優先）</div>
+                        <div class="prompt-content">国交省の不動産取引価格情報などを使って、
+取引事例を探す手順を整理してください。
+検索条件のコツと注意点も添えてください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">用途地域・都市計画情報の調査手順</div>
+                        <div class="prompt-content">用途地域や都市計画情報を調べる一般的な方法を、
+自治体サイトを前提にステップ形式で教えてください。
+出典URL例も併記してください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">収益還元法の一般的な考え方</div>
+                        <div class="prompt-content">収益還元法の基本的な考え方を、
+実務初心者向けにわかりやすく整理してください。
+数式の意味、注意点、誤解しやすいポイントも含めて。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">価格査定と鑑定評価の違い説明</div>
+                        <div class="prompt-content">不動産会社の価格査定と、
+不動産鑑定評価の違いを、
+依頼者向けにわかりやすく整理してください。
+出典があれば併記してください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
                 </div>
             </details>
 
@@ -949,6 +1036,7 @@
                     </div>
                 </summary>
                 <div class="prompt-list">
+                    <!-- 既存プロンプト -->
                     <div class="prompt-item">
                         <div class="prompt-label">資料一式から不足情報抽出</div>
                         <div class="prompt-content">アップロードした資料（登記簿、公図、評価証明書など）のリストと内容から、鑑定評価を行う上で「不足している可能性が高い情報」や「追加で確認すべき資料」を指摘してください。</div>
@@ -972,6 +1060,44 @@
                     <div class="prompt-item">
                         <div class="prompt-label">説明用の要点まとめ</div>
                         <div class="prompt-content">これまでの調査資料に基づき、依頼者への最終報告で伝えるべき「評価上の重要ポイント」を3点に絞って要約してください。数値の断定は避けてください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    
+                    <!-- 追加プロンプト (5件) -->
+                    <div class="prompt-item">
+                        <div class="prompt-label">資料一式から評価要因抽出</div>
+                        <div class="prompt-content">アップした資料一式から、
+価格形成要因（立地、規模、接道、法規制、収益性など）を抽出してください。
+重要度の高そうな順に整理してください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">鑑定書ドラフトの矛盾チェック</div>
+                        <div class="prompt-content">鑑定書ドラフトを読み込み、
+数値の不整合、論理の飛躍、表現の曖昧さを抽出してください。
+修正方針も短く添えてください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">過去案件との価格水準比較</div>
+                        <div class="prompt-content">過去の鑑定案件資料と今回案件を比較し、
+価格水準の違いとその理由仮説を整理してください。
+断定は避け、確認項目として出してください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">説明用スライド素材抽出</div>
+                        <div class="prompt-content">資料群から、
+依頼者説明用スライドに使える
+図表・数値・文章素材を抽出してください。</div>
+                        <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
+                    </div>
+                    <div class="prompt-item">
+                        <div class="prompt-label">鑑定レポート再利用フレーズ抽出</div>
+                        <div class="prompt-content">資料の中から、
+鑑定レポートや意見書で再利用できる
+定型フレーズや言い回しを抽出し、
+用途別（立地、法規制、価格水準、将来性など）に分類してください。</div>
                         <button class="prompt-copy-btn" onclick="app.copyText(this)">コピー</button>
                     </div>
                 </div>
